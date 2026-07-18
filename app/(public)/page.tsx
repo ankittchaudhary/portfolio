@@ -3,13 +3,13 @@ import { DownloadIcon, ArrowUpRight, MailIcon } from "lucide-react";
 import { FaGithub, FaInstagram, FaLinkedin, FaRegEnvelope } from 'react-icons/fa';
 import WhatIDo from "@/components/WhatIDo";
 import FeaturedWork from "@/components/FeaturedWork";
+import HomeHero from "@/components/sections/HomeHero";
 
 export default function Home() {
     return (
         <div className="flex flex-col">
-            <section className="min-h-[700px] flex items-center bg-[#F1E9DF] pt-20">
+            {/* <section className="min-h-[700px] flex items-center bg-[#F1E9DF] pt-20">
                 <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-0 items-center ">
-                    {/* Left Content */}
                     <div className="space-y-6">
                         <p className="uppercase tracking-[3px] text-sm font-medium text-zinc-500">
                             ANKIT CHAUDHARY
@@ -24,7 +24,6 @@ export default function Home() {
                             I&apos;m a creative developer focused on crafting clean, modern and user-centric websites.
                         </p>
 
-                        {/* Buttons & Socials... */}
                         <div className="flex items-center gap-5 mt-3 flex-wrap">
                             <a
                                 href="#work"
@@ -45,7 +44,7 @@ export default function Home() {
                                 </span>
                             </a>
                         </div>
-                        {/* Bottom: Social links */}
+                        
                         <div className="mt-16 md:mt-24">
                             <p className="text-[10px] font-semibold tracking-[0.22em] text-[#1a1a1a]/40 uppercase mb-3">
                                 Let's Connect
@@ -72,7 +71,6 @@ export default function Home() {
                         </div>
                     </div>
 
-                    {/* Photo */}
                     <div className="flex justify-center md:min-h-[700px] min-h-[620px] relative md:justify-end ">
                         <div className="absolute bottom-0 pointer-events-none select-none">
                             <Image
@@ -89,7 +87,8 @@ export default function Home() {
 
                 </div>
 
-            </section>
+            </section> */}
+            <HomeHero />
 
             <WhatIDo />
             <FeaturedWork />

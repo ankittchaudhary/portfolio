@@ -22,12 +22,9 @@ export default function Navbar() {
     return (
         <>
             <nav
-                className={`fixed top-0 left-0 right-0 z-[999] transition-all duration-500 ${scrolled
-                    ? "bg-[#ede9e3]/90 backdrop-blur-md"
-                    : "bg-transparent"
-                    }`}
+                className={`fixed top-0 md:top-2 left-0 mx-auto w-full max-w-7xl right-0 z-[999] transition-all duration-500 backdrop-blur-sm bg-white/80 backdrop-blur-lg md:shadow-sm rounded-0 md:rounded-full ${scrolled ? 'shadow-sm' : 'shadow-0'}`}
             >
-                <div className="max-w-[1340px] mx-auto px-6 md:px-10 h-[68px] flex items-center justify-between">
+                <div className="max-w-[1340px] mx-auto px-3 h-[68px] flex items-center justify-between">
                     {/* Logo */}
 
                     <Image
@@ -35,7 +32,7 @@ export default function Navbar() {
                         alt="Ankit Chaudhary"
                         width={50}
                         height={50}
-                        className="width:auto height:auto rounded-xl"
+                        className="width:auto height:auto rounded-2xl md:rounded-full"
                         priority
                     />
 
@@ -60,7 +57,7 @@ export default function Navbar() {
                     <div className="hidden md:flex items-center">
                         <a
                             href="#contact"
-                            className="inline-flex items-center gap-1.5 bg-[#1a1a1a] text-[#f5f0eb] text-[14px] font-medium px-5 py-2.5 rounded-full md:rounded-xl tracking-wide transition-all duration-300 hover:bg-[#333] hover:scale-[1.03] active:scale-[0.98]"
+                            className="inline-flex items-center gap-1.5 bg-[#1a1a1a] text-[#f5f0eb] text-[14px] font-medium px-5 py-2.5 rounded-full  tracking-wide transition-all duration-300 hover:bg-[#333] hover:scale-[1.03] active:scale-[0.98]"
                             style={{ fontFamily: "'DM Sans', sans-serif" }}
                         >
                             Let's Talk
@@ -107,7 +104,7 @@ export default function Navbar() {
 
             {/* Mobile Menu Overlay */}
             <div
-                className={`fixed inset-0 z-40 bg-[#ede9e3] flex flex-col justify-center items-center gap-10 transition-all duration-500 md:hidden ${menuOpen
+                className={`fixed inset-0 z-40 bg-white flex flex-col justify-center items-center gap-10 transition-all duration-500 md:hidden ${menuOpen
                     ? "opacity-100 pointer-events-auto"
                     : "opacity-0 pointer-events-none"
                     }`}
