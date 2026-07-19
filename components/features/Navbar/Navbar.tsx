@@ -22,7 +22,7 @@ export default function Navbar() {
     return (
         <>
             <nav
-                className={`fixed top-0 md:top-2 left-0 mx-auto w-full max-w-7xl right-0 z-[999] transition-all duration-500 backdrop-blur-sm bg-white/80 backdrop-blur-lg md:shadow-sm rounded-0 md:rounded-full ${scrolled ? 'shadow-sm' : 'shadow-0'}`}
+                className={`fixed top-0 md:top-2 left-0 mx-auto w-full max-w-7xl right-0 z-[999] transition-all duration-500 backdrop-blur-sm bg-white/90 backdrop-blur-lg md:shadow-sm rounded-0 md:rounded-full ${scrolled ? 'shadow-sm' : 'shadow-0'}`}
             >
                 <div className="max-w-[1340px] mx-auto px-3 h-[68px] flex items-center justify-between">
                     {/* Logo */}
