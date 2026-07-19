@@ -49,10 +49,10 @@ export default function HomeHero() {
 
                 <div className="mx-auto relative">
                     <div className="relative pointer-events-none select-none ">
-                        <div className="border-2 shadow-xl shadow-gray-300 border-gray-400  w-fit h-fit rounded-[58px] md:rounded-[60px] overflow-clip bg-linear-to-b from-pink-100 via-pink-50 to-white">
-                            <div className="w-[360px] md:w-[400px] min-h-[720px] border-black border-10 inset-0 rounded-[56px] md:rounded-[58px]">
+                        <div className="border-2 shadow-xl shadow-gray-300 border-gray-400  w-fit h-fit rounded-[58px] md:rounded-[60px] overflow-hidden bg-linear-to-b from-pink-100 via-pink-50 to-white">
+                            <div className="w-[360px] md:w-[393px] min-h-[720px] md:min-h-[780px] border-black border-10 inset-0 rounded-[56px] md:rounded-[58px]">
                                 {/*Dynamic Island*/}
-                                <div className="w-32 h-8 bg-black mx-auto mt-4 rounded-full relative">
+                                <div className="w-[126px] h-8 bg-black mx-auto mt-3 rounded-full relative">
                                     <div className="absolute left-2 bg-gray-800 w-4 h-4 top-1/2 -translate-y-1/2 rounded-full">
                                         <Image
                                             src="/camera_lens.png"
